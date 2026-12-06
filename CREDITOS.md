@@ -44,6 +44,14 @@ Ehrenberg-Bass e Byron Sharp, John Dawes, Binet e Field, Avinash Kaushik,
 Jonah Berger, Donald Miller, o quadro da AMEC, e investigação académica
 identificada nas fontes.
 
+## Comparação metodológica — 2026-12-06
+
+A revisão de [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+motivou os percursos de seleção de conversas, acompanhamento continuado de criadores e
+comparação visual de propostas nos módulos 06, 09 e 04. São instruções escritas para este
+conjunto; não foram importados código, modelos visuais ou textos da biblioteca. Cadências,
+tarifas, prescrições de alcance e integrações dessa biblioteca não são requisitos aqui.
+
 ## Licenciamento deste conjunto
 
 Todo o conteúdo deste repositório é distribuído sob **licença MIT**, em

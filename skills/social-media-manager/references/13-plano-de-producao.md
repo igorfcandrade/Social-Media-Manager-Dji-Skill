@@ -5,8 +5,9 @@ Transforma um conjunto de peças acordado numa lista única do que é preciso ca
 Usar este modo quando o utilizador pedir um **plano de produção**, uma lista de fotografias ou planos, um lote, uma campanha, um calendário com várias peças ou uma passagem organizada para gestão de projeto. Numa legenda avulsa ou numa peça simples, só o usar se for pedido ou se a produção tiver dependências materiais.
 
 Quando o plano incluir vídeo curto, aplicar também `14-producao-video-curto.md` à passagem do
-guião para captação, edição, master limpo, áudio, exportação e revisão. Este módulo consolida o lote;
-o módulo 14 especifica a execução do vídeo sem duplicar factos do caso.
+guião para captação, edição, master limpo, áudio, exportação, revisão e integração no acervo da
+sessão. Este módulo consolida o lote; o módulo 14 especifica execução e entrega sem duplicar factos
+do caso nem criar outro catálogo.
 
 ## Fronteira do modo
 
@@ -16,6 +17,54 @@ O plano especifica a produção; não publica, não agenda, não contrata, não 
 - **A PJM coordena:** reconciliação com trabalho já existente, tickets canónicos, ordem, capacidade, compromissos, estados e fecho após aceitação.
 - Uma PJM instalada é uma capacidade opcional, não uma dependência. Sem ela, entregar na mesma o bloco normalizado para utilização posterior.
 - Um handoff não aumenta a autorização existente. Alterar um quadro, atribuir trabalho, reservar recursos, publicar ou contactar terceiros exige autorização aplicável.
+
+## Primeira sessão e acervo
+
+Percurso curto para começar sem uma sessão utilizável ou para manter o acervo entre utilizações.
+Não exige o brief e a saída de oito secções de um plano completo. Se o utilizador disser que a
+sessão não correu bem, não adivinhar a causa nem concluir que todo o material existente é inútil:
+rever uma amostra acessível ou identificar apenas a dificuldade que muda o próximo ensaio.
+
+Quando já existir um lote novo de fotos/vídeos, aplicar `organizar-fotos-produtos` → auditoria
+incremental: comparar hashes/IDs com o catálogo, analisar só novos/alterados ou lacunas concretas,
+separar duplicados exatos de semelhantes, guardar relatório/seleção e atualizar o inventário.
+A produção usa o âmbito aprovado; pedido só de auditoria não autoriza cortes ou conteúdos.
+O percurso abaixo continua a servir a preparação da primeira captação e a reutilização geral.
+
+1. **Delimitar o ensaio.** Escolher uma peça/conjunto e um uso concreto, com os meios e tempo
+   disponíveis. Propor poucos enquadramentos com função e aceitação claras — por exemplo, vista
+   geral e detalhe — sem impor uma contagem de publicações. Incluir vídeo quando servir esse uso;
+   aplicar o módulo 14 à captação e à revisão, sem exigir vídeo para validar fotografias úteis.
+2. **Testar antes de ampliar.** Preparar peça, fundo, luz e orientação; captar uma amostra e
+   abri-la. Verificar foco, cor fiel à peça, luz, distrações e margem para o corte pretendido.
+   Para movimento/som, rever vídeo real e declarar a cobertura. Corrigir o problema observado
+   antes de repetir o lote; não prometer qualidade por equipamento ou definições apenas.
+3. **Guardar a seleção.** Respeitar a organização escolhida pelo projeto. Categoria →
+   modelo/conjunto → sessão é uma opção simples; fotos e vídeos podem partilhar a sessão.
+   Preservar o original e ligar-lhe edições e finais; confirmar localização e cópias acordadas.
+   Armazenamento, acesso e backup são condições a verificar, não capacidades implícitas da skill.
+4. **Catalogar e rever.** Encaminhar novos/alterados para `sistema-contexto-conteudo`, usando a
+   sua referência de catalogação para IDs, cores pesquisáveis, componentes, descrições e planos
+   de vídeo. Sem essa capacidade, registar uma seleção delimitada no inventário existente.
+   Manter um inventário comum, sem recopiá-lo para cada brief. Só executar análise automática de
+   pasta quando essa integração existir e tiver sido verificada; por defeito, iniciar a pedido.
+5. **Encontrar e utilizar.** Testar uma pesquisa pertinente, como modelo ou cor, e inspecionar
+   os candidatos. Confirmar direitos e destino antes de publicar. Registar a versão/excerto,
+   canal, data e ligação de cada utilização comprovada. Histórico ausente continua desconhecido.
+
+**Aceitação do ensaio:** material real inspecionado suficiente para a entrega escolhida,
+limitações identificadas, localização acessível e seleção reencontrável. Distinguir `captado`,
+`catalogado`, `aprovado` e `publicado`; a aceitação técnica não aprova publicação. Guardar o
+estado e o próximo passo na fonte do projeto, com a confirmação disponível.
+
+**Entrega curta:** lista de captação com finalidade e aceitação, localização da sessão,
+seleção ou lacunas observadas, revisão humana necessária e próximo passo. Ler o SOP do projeto
+se existir; ao pedi-lo, adaptar este percurso a poucas páginas em vez de criar outro catálogo.
+
+**Passagem a um site, quando pedida:** exportar apenas campos públicos revistos e finais
+aprovados, ligados por IDs estáveis. Um CSV transporta dados; confirmar que o importador os
+associa à entidade certa (produto ou ficheiro de media) e que existem filtros que os consultem.
+Implementar essa integração é trabalho próprio do site e não bloqueia o ensaio do acervo.
 
 ## Entradas mínimas
 
@@ -57,6 +106,11 @@ Criar uma linha por combinação peça × superfície × formato final. A adapta
 
 ### 3. Derivar e deduplicar ativos
 
+Consultar primeiro o inventário para reutilizar materiais já existentes. Quando for necessária
+catalogação ou pesquisa do acervo, usar a capacidade de `sistema-contexto-conteudo`, se disponível;
+sem ela, pedir ou inspecionar uma seleção delimitada. Conservar os IDs existentes e apontar para
+o inventário, sem copiar as descrições factuais para uma segunda fonte.
+
 Percorrer cada entrega e criar os IDs de origem. Reutilizar um ID apenas quando a mesma captação satisfaz todas as peças sem comprometer enquadramento, direitos, continuidade, qualidade ou sentido. Se houver dúvida, declarar a decisão de reutilização como provisória.
 
 ### 4. Especificar fotografias, vídeos e planos
@@ -68,7 +122,8 @@ Cada vídeo final aponta para uma lista ordenada de planos. Cada plano inclui en
 Para vídeo, distinguir `REAL` de `SIMULADO`, e não marcar um vídeo como `pronto-para-revisão`
 sem um ficheiro exportado que tenha sido aberto e inspecionado. Registar o projeto editável, o
 `MASTER-LIMPO`, as capacidades do editor/conector efetivamente testadas e a ficha `AUD-###` por
-faixa, uso e destino conforme o módulo 14.
+faixa, uso e destino conforme o módulo 14. Para concluir a entrega, aplicar também a sua secção 12:
+ficheiro integrado na sessão, cópia verificada, catálogo e entregas existentes atualizados.
 
 ### 5. Confirmar formatos
 
@@ -112,7 +167,7 @@ Propor tickets apenas para trabalho independentemente atribuível, sequenciável
 
 Cada candidato inclui resultado, IDs abrangidos, escopo e não objetivos, dependências, executor/revisor/dono de aceitação propostos ou confirmados, critérios de aceitação e estimativa proporcional à prontidão. Separar esforço ativo, revisão, espera e tempo decorrido quando material; não apresentar datas precisas para trabalho ainda cru.
 
-## Saída obrigatória
+## Saída obrigatória do plano completo
 
 Usar `../assets/plano-de-producao-modelo.md` e devolver, por esta ordem:
 

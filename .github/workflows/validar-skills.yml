@@ -20,5 +20,5 @@ jobs:
       - name: Executar testes portáteis
         run: |
           python3 -m venv /tmp/smm-test-env
-          /tmp/smm-test-env/bin/pip install Pillow
+          /tmp/smm-test-env/bin/pip install -r requirements-test.txt
           PATH="/tmp/smm-test-env/bin:$PATH" ./testar.sh

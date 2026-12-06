@@ -1,14 +1,14 @@
 # 4 — Criação de conteúdo
 
-Transformar uma intenção de negócio num artefacto publicável. Divide-se em duas metades com competências diferentes: **a escrita** (gancho, corpo, chamada à ação) e **a produção** (captação, direção de arte, montagem, acessibilidade).
+Transformar um objetivo de comunicação numa peça pronta para revisão. Articular **escrita**, quando necessária, e **produção**: captação, direção de arte, montagem e acessibilidade. Pode tratar produtos, serviços, pessoas, processos, eventos ou informação.
 
-**Cadência:** escrita quase diária · produção agrupada em blocos semanais ou quinzenais · revisão do sistema criativo mensal · revisão de fundo trimestral.
+Antes de criar, aplicar o [briefing adaptativo](contexto-do-caso.md#briefing-adaptativo). Aproveitar contexto, referências e aprovações existentes; não repetir o questionário. Objetivo, público e restrições orientam a peça; cadência pertence ao módulo 03 e ao contexto do caso.
 
-**Delegabilidade:** ✓ Alta na forma, nula na substância. Um assistente gera volume e variedade de ganchos — e é aqui que o ganho é maior, porque a qualidade de um gancho vem de escolher entre muitos, o que é caro em tempo humano e barato em máquina. Mas sem factos, histórias e imagens reais fornecidas, produz texto plausível e vazio, e é exatamente isso que o público reconhece e penaliza.
+Delegar pesquisa, propostas e execução dentro do âmbito autorizado; factos, direitos e aprovação continuam ligados às respetivas fontes e responsáveis.
 
 ## Anatomia de uma peça: cinco camadas
 
-Escrever e rever cada camada **em separado**, não a peça de uma assentada:
+Usar estas camadas para identificar a função e rever a coerência; não impõem blocos visíveis nem uma ordem de montagem:
 
 1. **Gancho** — os primeiros segundos, ou a primeira linha antes do corte.
 2. **Promessa** — o que quem lê leva daqui.
@@ -16,9 +16,48 @@ Escrever e rever cada camada **em separado**, não a peça de uma assentada:
 4. **Fecho e chamada à ação, quando úteis** — uma intenção principal, com atrito proporcional.
 5. **Acessibilidade e metadados** — texto alternativo, legendas, contraste, descrição.
 
-Rever **de trás para a frente**: a chamada à ação é coerente com a promessa? O corpo cumpre-a? O gancho promete o que o corpo entrega? Se a resposta for não, corrige-se **o gancho**, não o corpo.
+Rever a relação entre as camadas: a ação, quando existe, serve o objetivo? O desenvolvimento cumpre a promessa? A abertura representa o que se entrega? Corrigir a camada que causa o problema, preservando as decisões aprovadas não afetadas.
 
 A camada 5 nunca é opcional e é a primeira a desaparecer com pressa. Por isso está na lista de verificação e não na memória.
+
+## Comparação visual de propostas
+
+◐ Usar quando houver alternativas reais que exijam uma escolha editorial ou visual. Não criar
+variantes só para preencher uma grelha nem reabrir uma direção já aprovada. Comparar um pequeno
+conjunto proporcional à decisão, com o mesmo objetivo e contexto; explicar o que muda entre
+abordagens, em vez de apresentar diferenças cosméticas como conceitos distintos.
+
+**Mostrar o que existe:** usar a superfície de revisão do projeto e ligar cada proposta ao
+design ou ficheiro e à versão efetivamente apresentados. Incluir pré-visualização legível e
+texto associado; num carrossel, manter a ordem dos cartões; num vídeo, permitir ver a montagem
+e identificar os momentos em discussão. Imagens estáticas não demonstram ritmo, áudio ou
+legendas sincronizadas. Sem acesso à peça visual, entregar uma comparação textual claramente
+identificada, sem afirmar revisão visual. Um esboço ou simulação deve estar marcado como tal.
+
+Para cada alternativa, mostrar apenas o que ajuda a escolher:
+
+| Elemento | Conteúdo |
+|---|---|
+| Identidade e estado | ID, versão, destino/formato, ligação e estado real: proposta, produzida, em revisão ou aprovada com prova. |
+| Intenção e diferença | O que deve ajudar o público a perceber, sentir ou fazer; diferença concreta face às outras opções. |
+| Materiais e limites | Origem dos ativos e das alegações, material real versus provisório/gerado e pendências que condicionam a utilização. |
+| Recomendação | Opção preferida e razão, com o compromisso relevante: clareza, fidelidade, acessibilidade, esforço ou coerência. Não prever alcance como facto. |
+| Correção ou decisão | Problema observado, localização/cartão/instante, ajuste proposto e verificação necessária. |
+
+Reutilizar os campos, comentários e ligações existentes. HTML, PDF ou galeria são opções de
+apresentação quando úteis ao caso, não formatos obrigatórios nem novos catálogos editáveis.
+Não exigir exportação adicional quando o editor já permite a revisão pedida.
+
+**Fechar a escolha:** registar quem decidiu, o quê, quando e para que versão/uso, incluindo
+condições e âmbito do feedback. Uma recomendação do assistente não é aprovação. Preservar
+escolhas válidas; alterações que afetem o aprovado seguem a regra de nova revisão do caso.
+Uma decisão de composição não aprova automaticamente texto, direitos ou publicação.
+
+**Usar a aprendizagem:** separar correção desta peça, preferência reutilizável confirmada e
+hipótese sobre desempenho. Guardar a decisão na fonte existente e ligá-la às propostas. Se
+houver teste autorizado, definir comparação, indicador e período antes de ler o resultado;
+usar o módulo 07 para amostra e interpretação, e o 08 para promoção paga. Preferência do
+aprovador não equivale a eficácia demonstrada na audiência. Sem dados, manter a hipótese.
 
 ## O gancho
 
@@ -64,7 +103,7 @@ Os dados apontam em direções opostas conforme a plataforma, e é por isso que 
 
 ## Estruturas de copy
 
-Declarar a estrutura **antes** de escrever, não inferi-la depois. Um texto sem estrutura declarada tende a ficar descritivo — conta o que aconteceu em vez de fazer sentir alguma coisa.
+Quando ajudar a escrever, escolher uma estrutura pelo objetivo; não exigir uma fórmula de copy para uma peça visual ou informativa que já esteja clara.
 
 | Estrutura | Quando |
 |---|---|
@@ -79,31 +118,31 @@ Declarar a estrutura **antes** de escrever, não inferi-la depois. Um texto sem 
 
 ◐ Quando a peça pedir uma ação explícita, escolher uma principal. Uma peça contemplativa pode terminar sem CTA; testar o resultado em função do objetivo, sem garantir conversão.
 
-**Escada de atrito**, do mais barato ao mais caro:
+**Exemplos de ações para avaliar pelo esforço do público e pelo contexto**, sem uma ordem universal de conversão:
 
 ```
-reagir < comentar uma palavra < responder a uma pergunta < guardar < enviar a alguém
-< seguir < ver o perfil < clicar no link < enviar mensagem < marcar < comprar
+reagir · responder · guardar · enviar a alguém · seguir · consultar informação
+· enviar mensagem · marcar · comprar
 ```
 
-**A chamada à ação não pode custar mais do que aquilo que a peça acabou de dar.** Uma peça de puro entretenimento não pode pedir uma compra; uma peça que resolveu um problema real pode pedir mensagem. Sequenciar ao longo do mês em vez de empilhar dentro da mesma peça.
+Avaliar se a ação pedida é pertinente e compreensível para aquele público e se o esforço se justifica pelo objetivo e pela informação recebida. Não impor compra, mensagem ou outro percurso a todas as peças.
 
-◐ Pedir explicitamente uma ação produz essa ação — é o efeito melhor documentado e o menos interessante, porque não diz nada sobre alcance, envios ou vendas. **Otimizar a métrica que se pediu não é o mesmo que melhorar o resultado.** Os múltiplos que circulam não têm amostra publicada.
+◐ Uma CTA torna o próximo passo explícito, mas não garante que seja seguido. **Otimizar a métrica que se pediu não é o mesmo que melhorar o resultado.** Avaliar a ação em relação ao objetivo da peça.
 
 > As estatísticas que circulam sobre CTA ("+83% de conversão com botão", "+285% de CTR") não têm origem rastreável. Não repetir.
 
 ## Formato pela função, não pela moda
 
-Antes de produzir, responder a **uma** pergunta: quero que isto chegue a quem não me conhece, ou que quem já me conhece guarde e volte?
+Escolher o formato pelo objetivo, informação, público, materiais e uso confirmados no briefing. As funções abaixo são possibilidades editoriais, não resultados garantidos nem usos exclusivos:
 
 | Formato | Função |
 |---|---|
-| Vídeo curto vertical | Alcance e descoberta junto de não-seguidores |
-| Carrossel | Profundidade, referência, guardados junto de quem já segue |
-| Imagem única | Ritmo, identidade, presença — com desempenho em queda |
+| Vídeo curto vertical | Mostrar movimento, processo, demonstração ou acontecimento |
+| Carrossel | Sequência, comparação ou referência consultável |
+| Imagem única | Apresentar uma ideia, pessoa, acontecimento ou identidade visual |
 | Texto | Argumento e tempo de leitura nas superfícies cobertas que aceitam publicações de texto |
-| Direto | Confiança e conversão de audiência quente |
-| Áudio / podcast | Relação longa com poucos |
+| Direto | Interação e acompanhamento em tempo real |
+| Áudio / podcast | Conversa ou explicação centrada na escuta |
 
 ◑ O compromisso que melhor resume a escolha: no Instagram, Reels obtêm mais alcance mas menos taxa de interação do que carrosséis; carrosséis são o formato dos guardados. **Não há melhor formato — há melhor formato por objetivo.**
 *Metricool, estudo de Instagram 2026.* https://metricool.com/press-release-instagram-study-2026/
@@ -124,15 +163,9 @@ Usar estes mecanismos como hipóteses criativas, não como condições necessár
 
 Se o pedido for definir ou rever uma direção de arte completa — pesquisa visual, moodboard, sistema fotográfico, proporção entre fotografia e texto ou ritmo da grelha — usar primeiro `photo-first-art-direction`. Este módulo continua responsável pela função da peça e pela produção corrente; não duplica a metodologia especializada nem substitui as decisões visuais canónicas da marca.
 
-A consistência resulta de repetir cinco decisões, não de comprar melhor câmara: ◐
+◐ Traduzir a intenção e a identidade do caso em decisões adequadas ao material: luz e contraste que revelem o assunto, fundos e enquadramentos que o tornem legível, movimento com função, texto e cor dentro dos limites aprovados. Luz difusa ou direta, composição estável ou móvel e maior ou menor densidade podem servir intenções diferentes; nenhuma é uma estética obrigatória.
 
-1. **Luz** — janela grande, luz lateral e difusa. **O sol direto é o problema, não a solução.** É a decisão de maior impacto e a mais barata.
-2. **Família de fundos** — dois ou três, sempre os mesmos.
-3. **Enquadramento e altura de câmara** padrão.
-4. **Paleta e tipografia** de sobreposição.
-5. **Tratamento de cor** de exportação.
-
-Telemóvel: bloquear foco e exposição antes de disparar, ligar a grelha, limpar a lente. Fotografar em sessões agrupadas, não peça a peça.
+Confirmar no aparelho se foco, exposição e grelha ajudam o enquadramento pretendido; limpar a lente e testar a captação. Agrupar sessões quando isso reduzir esforço sem prejudicar o resultado. Para vídeo, os critérios de montagem, sobreposições e comparação de cor pertencem ao módulo 14.
 
 ## Vídeo curto
 
@@ -215,7 +248,7 @@ Onde estraga em concreto: rostos e mãos sintéticos em contexto que se apresent
 - Legendas automáticas por rever.
 - Texto de baixo contraste sobre fotografia, ilegível ao sol.
 - Saltar o texto alternativo por pressa.
-- Escolher formato pela moda: Reels para conteúdo de referência que devia ser carrossel.
+- Escolher formato pela moda sem avaliar objetivo, público, informação e materiais.
 - Cortes rápidos sem substância: acrescentam trabalho sem demonstrarem, por si, retenção, ações ou memória.
 - Investir esforço em blocos de hashtags que a própria plataforma diz não aumentarem alcance, em vez de investir no gancho.
 - Otimizar para gostos porque são visíveis, ignorando guardados e envios.

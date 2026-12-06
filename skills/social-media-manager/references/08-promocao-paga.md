@@ -234,6 +234,10 @@ Os valores de referência por indústria variam demasiado e quase nenhum declara
 
 ## Teste criativo
 
+Para apresentar alternativas e recolher uma escolha ligada à versão, seguir
+[Comparação visual de propostas](04-criacao-de-conteudo.md#comparação-visual-de-propostas).
+A escolha para revisão ou teste não autoriza ativar anúncios nem alterar orçamento.
+
 É onde está o ganho real. O sistema otimiza a distribuição; a criatividade decide o teto — e isso ganha peso nas configurações Advantage+ em que as sugestões de audiência não funcionam como fronteiras rígidas (PLAT-026).
 
 - **Uma variável de cada vez** — gancho, imagem de abertura, oferta, formato.

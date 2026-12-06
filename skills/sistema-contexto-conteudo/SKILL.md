@@ -1,6 +1,6 @@
 ---
 name: sistema-contexto-conteudo
-description: Audita, estrutura e mantém o contexto necessário para produzir conteúdo de marca atual e multicanal. Usa ao preparar um projeto, rever fontes de verdade ou detetar dados em falta. Aceita contexto em qualquer formato e só cria ficheiros quando a pessoa pede uma estrutura documental.
+description: Audita e mantém o contexto factual de conteúdo; cataloga e pesquisa acervos de fotografias e vídeos. Usa para rever fontes, organizar materiais selecionados ou reencontrar ativos e utilizações. Aceita contexto em qualquer formato; cria estrutura documental quando pedida.
 ---
 
 # Sistema de contexto de conteúdo
@@ -12,6 +12,17 @@ Esta skill prepara a camada factual de um sistema de conteúdo. Não substitui a
 As skills guardam **lógica e critérios**. Os ficheiros do projeto guardam **factos da marca**. Nunca fixar numa skill preços, stock, prazos, estado do checkout, datas anuais, métricas, regras correntes de plataforma ou permissões de uso de ativos.
 
 Os guias desta skill explicam o que um bom ficheiro deve conter. Não são fontes factuais sobre uma marca concreta.
+
+## Catalogar ou pesquisar materiais
+
+Para catalogar materiais já selecionados, organizar o acervo ou encontrar material reutilizável,
+aplicar [Catalogação e pesquisa do acervo](references/catalogacao-e-pesquisa-acervo.md), com os
+campos de [Inventário de ativos](references/guia-ativos.md). Entregar registos e seleção visual
+proporcionais ao pedido; o formato de auditoria abaixo só se aplica quando essa auditoria foi pedida.
+A mesma capacidade pode ser executada por um agente; não implica serviço permanente nem monitor de pasta.
+Para auditoria visual de uma nova sessão, seleção e cortes, encaminhar para
+`organizar-fotos-produtos` quando disponível. Incorporar os seus registos no catálogo existente,
+sem repetir a inspeção dos mesmos ficheiros; reabrir apenas dúvidas ou materiais alterados.
 
 ## Fluxo de trabalho
 

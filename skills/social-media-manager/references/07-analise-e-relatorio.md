@@ -10,19 +10,14 @@ Transformar números de plataforma em decisões — e, tão importante, saber o 
 
 **Reagir a um único post.**
 
-Um resultado excecional é quase sempre qualidade real **mais ruído aleatório**. A regressão à média garante que o seguinte será mais normal — o que leva a concluir erradamente que "a fórmula deixou de funcionar". ◑
+Um resultado isolado pode combinar qualidade, contexto e variação aleatória. Comparar peças
+relevantes e períodos equivalentes antes de atribuir uma causa. Uma peça pode revelar um erro
+ou uma pergunta útil, mas não prova uma fórmula editorial.
 
-A decisão toma-se sobre **grupos** de peças, nunca sobre uma peça.
-
-**Regra dos três**, substituto pragmático da significância estatística para contas sem volume: ◐
-
-| Observações | Estado |
-|---|---|
-| 1 vez | Nota |
-| 2 vezes | Hipótese |
-| 3 ou mais | Hipótese de trabalho — muda o plano |
-
-É prática defensável, não método estatístico. Reduz o risco de confundir ruído com padrão; não o elimina.
+Repetições ajudam a formar hipóteses; três ocorrências não são significância estatística nem
+uma autorização automática para mudar a cadência. Registar hipótese, amostra, explicações
+alternativas e decisão proporcional ao sinal. Se os dados forem insuficientes, propor o próximo
+teste ou a recolha necessária, em vez de inventar uma conclusão.
 
 ## Definir antes de medir
 
@@ -32,7 +27,7 @@ Ordem obrigatória — *Digital Marketing and Measurement Model*, Avinash Kaushi
 objetivo de negócio → meta → indicador → ALVO NUMÉRICO → segmentos de análise
 ```
 
-O alvo numérico é o passo mais saltado e o mais crítico. **Sem alvo definido antes, qualquer resultado pode ser narrado como sucesso.**
+Definir indicador e critério de decisão antes do teste. Sem uma base suficiente, começar por recolher uma linha de base; não inventar um alvo numérico só para preencher a ficha.
 
 O passo dos segmentos força a pensar em análise por grupo (formato, tema, hora) em vez de post a post — é a defesa estrutural contra o erro central.
 
@@ -113,7 +108,7 @@ Mitigações do inquérito: rodar a ordem das opções entre respondentes, inclu
 
 Uma variável de cada vez · critério de paragem definido **antes** · registar o resultado mesmo quando é inconclusivo.
 
-◐ Testes A/B em conteúdo orgânico de contas pequenas raramente atingem significância estatística. **Um post que alcança 340 pessoas não é uma experiência válida** — dizer isso é uma das funções mais valiosas de quem analisa. A alternativa defensável é acumular padrões replicados ao longo do tempo.
+◐ Testes A/B em conteúdo orgânico de contas pequenas raramente atingem significância estatística. O alcance isolado não determina a validade: considerar eventos observados, desenho do teste e diferença que se quer detetar. Em amostras pequenas, usar os resultados como sinal exploratório e repetir comparações pertinentes, sem prometer causalidade.
 
 > Os limiares que circulam ("esperar 500 a 1.000 impressões por variante") são regras práticas sem origem estatística verificável.
 
@@ -138,19 +133,19 @@ O número só tem significado se o conjunto competitivo for **definido explicita
 
 Cada secção em quatro tempos: **Situação** (o que era esperado) → **Complicação** (o que mudou) → **Questão** (o que isso levanta) → **Resposta** (a decisão proposta).
 
-E cada secção termina numa frase no formato **ação + quantidade + prazo + responsável**:
+Terminar cada conclusão útil numa decisão ou próximo teste; quantidade, prazo e responsável só quando sustentados ou explicitamente propostos:
 
 > "Passar a dois carrosséis por semana no pilar X durante setembro — responsável: Y."
 
-Se uma secção não consegue produzir essa frase, ou faltam dados ou a secção não devia estar no relatório.
+Se faltarem dados, identificar o que falta e como isso limita a decisão. Não fabricar uma ação, compromisso ou responsável para completar o formato.
 
 Para quem decide, abrir com **impacto de negócio**, não com taxa de interação.
 
 Estrutura completa e modelo em `../assets/relatorio-mensal-modelo.md`.
 
-**Comparar sempre com o mês anterior E com o mesmo mês do ano anterior** — sem isso, a sazonalidade lê-se como desempenho.
+**Comparar com períodos pertinentes e disponíveis**, incluindo o mesmo período do ano anterior quando comparável. Declarar diferenças de calendário, distribuição, investimento ou definições; histórico ausente não se inventa.
 
-**Usar mediana, não média.** A distribuição em social é fortemente enviesada por virais; qualquer benchmark que reporte médias sem medianas merece desconfiança.
+**Escolher a agregação pela pergunta.** Mediana ajuda a descrever a peça típica; total e média podem responder a outras perguntas. Mostrar dispersão ou exceções relevantes e não trocar a fórmula entre períodos.
 
 ## Métricas que não vêm das redes sociais
 
@@ -173,13 +168,19 @@ A consequência operacional mais ignorada desta área: **uma análise que não f
 
 **Exportar todos os meses, para uma folha própria.** Sem exportação, o negócio pode perder granularidade, comparabilidade e acesso a períodos que já saíram da janela; alguns relatórios agregados podem continuar disponíveis, mas já não reproduzem necessariamente a análise original.
 
-⚠️ **Uma das decisões irreversíveis se for adiada:** se a análise depender dos dados ao nível do utilizador e do evento usados em explorações e a retenção do Google Analytics estiver no valor mais curto, mudá-la para o mais longo **agora**. Os dados que expirarem entretanto não voltam; esta definição não afeta os relatórios agregados standard. Exportar métricas com janelas próprias antes de expirarem é a outra proteção.
+Se a análise depender de dados sujeitos a retenção, conferir a configuração e propor a recolha/alteração pertinente. Não alterar contas ou retenção por iniciativa da skill; aplicar autorização e condições do caso. Os dados que expirarem entretanto não voltam; esta definição não afeta os relatórios agregados standard. Exportar métricas com janelas próprias antes de expirarem é a outra proteção.
 
 E o dado de resultado que **não expira** e não depende de plataforma nenhuma: a resposta à pergunta "como nos conheceu?", registada no momento do pedido.
 
 ## Registo de aprendizagens
 
 Hipótese · variante · resultado · decisão · data · vezes observado.
+
+Reutilizar o registo canónico, com ligações às peças/versões, conversas ou colaborações
+analisadas, fonte/período dos dados e próximo ajuste ou teste proposto. O resultado observado
+deve poder confirmar, contrariar ou deixar a hipótese inconclusiva. Distinguir preferência
+humana e aprovação de evidência de desempenho; quando não houver dados, não converter a
+escolha editorial num resultado medido. O método de comparação visual vive no módulo 04.
 
 Sem isto, a mesma pergunta é reinvestigada de trimestre a trimestre e o conhecimento evapora-se com a rotação de quem gere a conta. As conclusões que se mantêm verdadeiras voltam para o perfil de marca.
 
@@ -198,10 +199,10 @@ Sem isto, a mesma pergunta é reinvestigada de trimestre a trimestre e o conheci
 - Apresentar crescimento do alcance **total** como melhoria quando o alcance **médio por post** desceu.
 - Confiar em percentagens de sentimento automáticas.
 - Calcular share of voice mudando o conjunto competitivo entre períodos.
-- Relatar médias em vez de medianas.
+- Escolher uma agregação que esconda a distribuição ou mude o significado da comparação.
 - Páginas de gráficos bonitos que terminam sem uma única decisão.
 - Comparar mês com mês sem controlar sazonalidade.
-- Definir indicadores sem alvo numérico prévio.
+- Declarar sucesso sem critério; inventar alvos ou histórico quando ainda falta uma linha de base.
 - Medir tudo o que a plataforma oferece: 40 números não geram decisões, geram paralisia.
 - Aplicar benchmarks de perfis de influenciador a contas de marca.
 - Não registar as aprendizagens.

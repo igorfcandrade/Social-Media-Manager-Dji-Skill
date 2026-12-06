@@ -4,12 +4,20 @@
 
 Manter um inventário canónico de fotografias, vídeos, áudio, ilustrações, logótipos, fontes e modelos disponíveis. Permite saber rapidamente o que existe, se representa corretamente a oferta, em que formatos pode ser usado e se os direitos e consentimentos estão documentados.
 
+Para analisar um lote ou pesquisar materiais, usar
+[Catalogação e pesquisa do acervo](catalogacao-e-pesquisa-acervo.md). Este guia define os campos
+e direitos; aquela referência orienta inspeção, organização e reutilização.
+
 ## Informação obrigatória
 
 - Responsável pelo inventário, estado, última verificação e próxima revisão.
 - Um identificador estável e único por ativo.
 - Caminho ou localização controlada; nunca depender apenas de uma descrição informal.
-- Tipo, conteúdo representado, produto/ocasião associados e data de criação.
+- Tipo e descrição do conteúdo observado; termos de pesquisa consistentes.
+- Categoria, modelo/conjunto e componentes confirmados por referência ao catálogo; associações
+  editoriais sugeridas separadas da identidade e ocasião original conhecidas.
+- Sessão e data de captação quando conhecidas; data de entrada/análise identificada separadamente.
+- Identificação de versão/hash quando disponível, método e cobertura da análise (incluindo vídeo parcial).
 - Autor/criador, titular e base de utilização: próprio, licenciado, cedido ou outro.
 - Prova de licença ou consentimento, respetivo âmbito, territórios, canais e validade.
 - Pessoas identificáveis, menores, conteúdo de clientes e autorizações aplicáveis.
@@ -18,6 +26,12 @@ Manter um inventário canónico de fotografias, vídeos, áudio, ilustrações, 
 - Características técnicas úteis: formato, dimensões, orientação, duração e qualidade.
 - Recursos de acessibilidade disponíveis: texto alternativo, legendas e transcrição.
 - Restrições, derivados e relação com o ficheiro original.
+- Excertos de vídeo úteis com início/fim quando analisados.
+- Utilizações confirmadas por referência às peças/publicações, com cobertura do histórico declarada.
+  Estado de aprovação não substitui histórico de publicação; ausência de registos não prova ineditismo.
+
+Referenciar dados comuns da sessão, titularidade ou licença quando já tenham um dono válido,
+em vez de os copiar por ficheiro. Adaptar o detalhe ao lote e ao trabalho pedido.
 
 Não guardar dados pessoais desnecessários. Referenciar a prova de consentimento num local protegido, em vez de a copiar para o inventário.
 

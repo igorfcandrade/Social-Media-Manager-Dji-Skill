@@ -45,12 +45,25 @@ supersedes: []
 | Asset ID | POR_CONFIRMAR |
 | Nome e localização controlada | POR_CONFIRMAR |
 | Tipo | POR_CONFIRMAR |
-| Conteúdo/produto/ocasião | POR_CONFIRMAR |
+| Descrição visual e termos de pesquisa | POR_CONFIRMAR |
+| Categoria/modelo/conjunto e componentes confirmados | POR_CONFIRMAR |
+| Ocasião original conhecida / associações editoriais sugeridas | POR_CONFIRMAR |
+| Sessão e referências comuns | POR_CONFIRMAR |
+| Versão/hash e método/data/cobertura da análise | POR_CONFIRMAR |
 | Data de criação | POR_CONFIRMAR |
 | Formato, dimensões e orientação | POR_CONFIRMAR |
-| Duração, se aplicável | POR_CONFIRMAR |
+| Duração e excertos úteis (início/fim), se aplicável | POR_CONFIRMAR |
 | Representa corretamente a oferta atual? | POR_CONFIRMAR |
 | Original e derivados | POR_CONFIRMAR |
+
+### Utilizações
+
+Cobertura do histórico: POR_CONFIRMAR. Sem registos não significa nunca publicado.
+Referenciar as peças e publicações canónicas; não copiar as métricas para aqui.
+
+| Peça/versão | Publicação (canal/data/URL) | Excerto utilizado | Estado comprovado |
+|---|---|---|---|
+| POR_CONFIRMAR | POR_CONFIRMAR | POR_CONFIRMAR | POR_CONFIRMAR |
 
 ### Direitos e consentimentos
 

@@ -27,6 +27,11 @@ inalterados já revistos, nem interpretar “automática por sessão” como vig
 Registar separadamente identidade, seleção, produção e publicação aprovadas. Havendo decisões
 em falta, apresentar a seleção concreta por IDs e as dúvidas; não uma aprovação em branco.
 
+Na preparação, separar decisão visual, execução mecânica e revisão conforme
+[execução por fases](references/execucao-por-fases.md). Reusar um plano fechado e ferramentas
+testadas; o executor recebe só as decisões e restrições necessárias, sem repetir a análise
+do caso. Estes papéis não obrigam a usar vários modelos nem autorizam mudar de editor.
+
 ## 1. Contexto e identificação
 
 Ler as fontes do caso sobre identidade visual, catálogo, organização e exportação. Aproveitar
@@ -95,7 +100,11 @@ nos formatos; se um corte faltar, conservar a lacuna e explicar, não trocar a v
 Compor cada formato visualmente a partir do original, da sua renderização integral fiel ou
 do master editado aprovado, identificando a fonte imediata e a versão usada.
 Não gerar um formato a partir de outro derivado, nem aplicar corte central a todo o lote.
-Um original pode alimentar vistas distintas, identificadas por número e descrição.
+Um original pode alimentar vistas distintas, identificadas por número e descrição. Explorar
+ativamente essa possibilidade quando as fontes forem semelhantes ou faltarem planos próximos:
+selecionar enquadramentos e detalhes antes de exportar, em vez de atribuir uma vista a cada ficheiro.
+Uma vista distinta muda o assunto destacado, a escala de leitura ou a informação visível;
+alterar só a proporção, deslocar ligeiramente o corte ou renomear não basta.
 
 Na primeira imagem, centrar visualmente o conjunto principal com a base. Se o modelo posterior
 tiver barra, rodapé ou título, reservar fundo real na zona adequada sem esconder a peça/base.
@@ -121,7 +130,10 @@ Identificar método e fonte da renderização. Se for preciso desenvolver e alte
 explicar antes e obter a decisão necessária. Preservar o RAW entretanto.
 
 Sem resolução suficiente, entregar menor com proporção correta e dimensão identificada.
-Sem enquadramento útil, omitir e indicar a fotografia adicional concreta que o resolveria.
+Antes de declarar que falta um detalhe, experimentar recortes das fontes integrais e rever
+foco, oclusões e resolução à dimensão de entrega. Registar o motivo concreto dos candidatos
+inviáveis; ter muitos pixels não prova nitidez. Sem enquadramento útil, omitir e indicar a
+fotografia adicional concreta que o resolveria.
 Não forçar seis imagens nem disfarçar limites com uma nota genérica.
 
 Conservar as camadas original → master editado aprovado (se existir) → derivados. Não criar

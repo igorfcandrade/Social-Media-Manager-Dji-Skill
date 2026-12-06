@@ -1,10 +1,14 @@
 # 3 — Planeamento editorial e calendário
 
-Transformar estratégia em peças concretas, datadas e produzíveis. O trabalho real não é decidir o post de amanhã — é construir um sistema que garanta que há sempre peça pronta sem depender de inspiração nem de heroísmo de véspera.
+Transformar estratégia em peças concretas, datadas e com necessidades materiais claras.
+A semana é a unidade de trabalho; um período maior organiza-se por semanas. Horários de rotina,
+prazos de revisão, cadência de publicação e alcance das aprovações vêm do contexto operacional.
+Não os fixar neste método.
 
-**Cadência:** diária para capturar ideias · semanal para rever · mensal para fechar o mês seguinte e produzir em lote · trimestral para rever pilares e cadência · anual para o mapa de sazonalidade.
-
-**Delegabilidade:** ✓ Alta na estrutura, nula no juízo. Um assistente propõe o calendário inteiro; o humano aprova o lote. É o ponto de controlo mais eficiente de todo o processo — aprovar um mês de uma vez custa minutos e evita vinte correções soltas.
+A etapa **planear** cria ou revê o calendário e prepara a passagem para execução e informação.
+Não produz criativos, escreve legendas completas, executa integrações de entrega, envia mensagens,
+publica ou agenda. As secções de produção e operação abaixo só se aplicam quando essas etapas
+forem pedidas e autorizadas.
 
 > Sinal de alarme: se o calendário produzido serviria igualmente bem um concorrente com o nome trocado, o juízo humano não entrou.
 
@@ -17,13 +21,17 @@ Transformar estratégia em peças concretas, datadas e produzíveis. O trabalho 
 2. o que o público procura ou pergunta;
 3. o que serve um objetivo de negócio.
 
-**Validar com dados, não com opinião:** agrupar os posts dos últimos 90 dias por **tema** (não por formato) e ver que aglomerados já existem de facto na conta.
+**Ajustar com dados quando existirem:** agrupar o histórico por **tema** (não apenas por formato),
+declarando período e amostra. Sem métricas suficientes, propor com julgamento editorial baseado
+na marca, objetivos, público, época e materiais. Explicar as escolhas como propostas; não inventar
+desempenho nem esperar um número fixo de meses para começar ou ajustar o plano.
 
 Cada pilar escreve-se com: nome · âmbito · **contra-âmbito** ("este pilar NÃO cobre...") · objetivo de negócio · 5 exemplos de peças.
 
 O contra-âmbito é a parte que ninguém escreve e a que evita a deriva. Teste de validação: se não conseguires listar 15 ideias por pilar sem esforço, o pilar é demasiado estreito ou não é um pilar.
 
-Pilares vagos que não geram nada: "inspiração", "lifestyle", "novidades".
+Nomes como "inspiração", "lifestyle" ou "novidades" precisam de âmbito e função concretos;
+o nome, por si só, não torna um tema útil nem o exclui do plano.
 
 ### Segunda dimensão: Hero / Hub / Help
 
@@ -48,31 +56,24 @@ Valem como **travão contra feeds que são só catálogo**, não como números a
 
 Os dois erros são simétricos e ambos comuns: o feed que é só catálogo, e os meses de "conteúdo de valor" sem nunca dizer o que se vende, a quanto e como se compra.
 
-## Cadência: o que os dados dizem mesmo
+## Cadência e capacidade
 
-O achado mais forte da área, e o que deve governar a decisão:
-
-◑ **A consistência medida em número de semanas com publicação pesa mais do que o volume bruto.** Contas que publicaram em 20 ou mais das últimas 26 semanas tiveram cerca de 450% mais interações por post do que quem publicou em 4 semanas ou menos.
-*Amostra: mais de 100.000 utilizadores de uma ferramenta de agendamento, 26 semanas, 10 plataformas, medianas. Enviesamento: quem publica em 20+ semanas tem provavelmente estrutura e recursos, não apenas disciplina.*
-
-◑ Publicar mais aumenta o crescimento agregado, mas o alcance por post tende a descer à medida que a frequência sobe. As duas coisas são verdadeiras ao mesmo tempo, e é por isso que "publicar mais" não é uma resposta.
-
-◐ O volume médio de publicação das marcas tem vindo a **descer**, não a subir, e as fontes de indústria apresentam a redução como escolha estratégica para libertar tempo para peças melhores. *Os valores concretos que circulam não identificam o relatório de origem — usar a direção, não os números.*
-
-**Todos os estudos de frequência são correlacionais.** Nenhum isola qualidade de conteúdo, e as próprias fontes avisam que contas maiores cresceriam de qualquer forma. Ver as amostras completas em `11-numeros-de-referencia.md`.
-
-**A cadência certa calcula-se a partir das horas realmente disponíveis, não de referências de indústria.** Uma cadência que colapsa em seis semanas é pior do que uma cadência menor que dura um ano — e o colapso é exatamente o padrão que os dados associam a pior resultado.
+Aplicar a cadência confirmada no caso e avaliar a sua sustentabilidade com a capacidade atual.
+Não impor referências de indústria, estimativas antigas ou horas desconhecidas como teto.
+Se houver conflito real, explicitar a dependência e propor ajuste; não mudar a decisão por
+iniciativa própria. Os estudos de frequência não isolam, por si só, qualidade, recursos ou
+causalidade. Para usar números externos, consultar amostra e limites no módulo 11.
 
 ## Duas faixas: sempre-ligado e campanha
 
-Separação estrutural do plano, planeada em documentos diferentes e fundida no calendário:
+Distinguir no calendário existente, sem exigir documentos paralelos:
 
 - **Sempre-ligado** — a base contínua que constrói presença e gera dados. Tem de ser produzível **sem esforço extraordinário**, porque corre 12 meses por ano.
 - **Campanha** — picos concentrados com data-âncora, objetivo comercial e fim definido. É o que justifica horas extra.
 
 Prática comum: base maioritária, 3 a 4 picos por ano. ◐
 
-Nunca deixar a campanha comer a base — é assim que se cria o vazio de seis semanas depois de um pico.
+Avaliar o que a campanha desloca e como retomar a base; a prioridade depende do objetivo do caso.
 
 ## Retro-planeamento a partir da data-âncora
 
@@ -84,7 +85,7 @@ data-âncora → seguimento → pico → aquecimento → produção → aprovaç
 
 **A antecedência não é uma constante — deriva do ciclo de decisão do cliente.** Impulso: dias. Encomenda personalizada: semanas. Serviço B2B ou decisão familiar: meses. O erro clássico é usar a antecedência do calendário de outra pessoa.
 
-Comunicar demasiado cedo mata a conversão tanto quanto comunicar tarde: quem vê seis semanas antes esquece-se, quem vê tarde já não chega a tempo.
+Distinguir descoberta, consideração e prazo comercial. A antecedência útil depende da decisão de compra; testar com dados do caso, sem presumir uma janela universal.
 
 Quando há prazo de produção e entrega, a data-limite de encomenda **calcula-se** a partir do prazo real e comunica-se como data concreta — nunca "encomende cedo" em abstrato.
 
@@ -104,15 +105,84 @@ Se falhar (1) ou (2), recusar — e **registar a recusa**, para não se voltar a
 
 ## O calendário editorial
 
-Não é uma vista de calendário bonita — é uma tabela onde cada linha é uma peça e onde **nenhuma peça avança sem os campos obrigatórios preenchidos**.
+Usar o calendário e a ficha existentes no caso, incluindo WordPress quando for esse o sistema
+canónico. Não criar calendários paralelos nem pedir ao utilizador que copie informação entre
+ferramentas. O CSV em `../assets/calendario-editorial-modelo.csv` é apenas um ponto de partida
+opcional para casos sem estrutura; não substitui a ficha existente nem define os requisitos
+de todas as etapas.
 
-**Obrigatórios:** data e hora · plataforma e formato · pilar · estado (ideia / aprovado / em produção / em revisão / agendado / publicado) · dono · texto final · ficheiro · chamada à ação e destino.
+### Planear e rever a semana
 
-**Fortemente recomendados:** campanha · aprovador e prazo · direitos de utilização do material (sobretudo se envolve pessoas, clientes ou música) · dependências (esperar por stock, por foto, por resposta) · resultado depois de publicado.
+1. **Delimitar:** receber semana ISO, ano ISO e datas concretas; verificar que correspondem.
+   A semana vai de segunda-feira a domingo e o ano ISO pode diferir do civil na passagem de ano.
+   Resolver o período a partir do pedido/contexto quando inequívoco; perguntar só se houver conflito
+   ou ambiguidade que mude o trabalho. Não presumir horas de publicação ou prazos de revisão.
+2. **Reconciliar:** ler calendário atual, decisões confirmadas e feedback recente. Se já houver
+   plano, rever apenas o necessário; preservar escolhas válidas e alterações humanas. Propostas
+   antigas continuam propostas. Distinguir ajustes às fichas, regras reutilizáveis e hipóteses.
+3. **Escolher com intenção:** aplicar diretrizes, objetivos, canais, cadência e condições comerciais
+   atuais nas fontes do caso. Considerar produto/oferta, atelier/processo, inspiração, comunidade
+   e ocasiões conforme a intenção, sem quotas fixas nem preenchimento só para atingir quantidade.
+   Uma reutilização deve cumprir uma função editorial, como reunir peças já apresentadas para
+   comparar opções; não a descrever como novidade nem inventar resultados anteriores.
+4. **Consultar materiais:** começar pelo inventário indicado pelo caso (por exemplo, `ATIVOS.md`),
+   depois relatórios e catálogos das sessões relevantes. Aproveitar seleção, cortes, ordem,
+   aprovações e limitações documentadas, reconciliando confirmações posteriores. Não abrir fotos
+   por defeito, repetir auditorias ou pedir material já disponível; inspecionar apenas a dúvida
+   concreta que os registos não resolvam. A prioridade entre acervo e nova captação vem do caso.
+5. **Separar dependências:** distinguir material utilizável, trabalho do assistente na execução
+   e faltas reais que exigem ação do utilizador. Localização, receção, direitos ou adequação
+   desconhecidos ficam `POR CONFIRMAR`; fonte inacessível não prova inexistência. Planear com
+   hipóteses explícitas e continuar as peças independentes. Para vídeo, aplicar a exigência
+   material do caso; se exigir captação real, fotografias não a substituem. Quando faltar vídeo
+   necessário, deixar produto/assunto e planos simples de captação, com a quantidade acordada
+   no contexto, sem produzir o guião completo nesta etapa.
+6. **Preparar e guardar:** preencher a ficha abaixo no sistema canónico, dentro da autorização.
+   Reler antes de gravar e usar o controlo de revisão disponível. Perante conflito, reler e
+   reaplicar só a alteração ainda pertinente, sem substituir a edição humana; continuar nas
+   fichas independentes. Conferir o que ficou guardado. Se não houver acesso, preservar a retoma
+   e declarar a limitação, sem alegar atualização nem criar outra fonte editável.
+7. **Passar às etapas seguintes:** a execução recebe as fichas e dependências. Para «informar»,
+   preparar um resumo com semana/datas, localização do plano, estado para revisão e prazo
+   confirmado no contexto. Acrescentar apenas pedidos externos indispensáveis, numerados e
+   deduplicados; não listar tarefas internas ou inventário disponível como pedidos ao utilizador.
+   Preparar o resumo não o envia nem abre uma janela de aprovação por silêncio.
 
-Modelo pronto em `../assets/calendario-editorial-modelo.csv`.
+### Ficha por publicação
 
-**Folga reativa:** deixar 10 a 30% dos lugares por preencher. Sem folga, qualquer imprevisto obriga a desfazer o plano — e um plano desfeito deixa de ser respeitado. Com folga, o reativo tem sítio próprio e não canibaliza o planeado. ◐
+| Campo de planeamento | Conteúdo |
+|---|---|
+| Identificação e período | ID existente, data, semana ISO e ano ISO; hora apenas se definida |
+| Objetivo | O que a publicação deve ajudar a perceber, sentir ou fazer |
+| Tema e abordagem | Assunto concreto, mensagem principal e pilar/campanha quando aplicável |
+| Canal e formato | Destinos e formato por destino |
+| Apresentação | Resumo cartão a cartão ou plano a plano, com a função de cada momento |
+| Razão da escolha | Ligação ao objetivo, contexto e materiais; distinguir evidência de hipótese |
+| Material existente | Referência à sessão/seleção, IDs ou ficheiros pertinentes e limitações conhecidas |
+| Dependências | Trabalho do assistente separado de pedidos externos; responsável/prazo só se confirmados |
+| Estado e questões | Estado real da ficha, hipóteses, decisões e informação por confirmar |
+| Ação seguinte | Uma ação e destino quando fizerem sentido para o objetivo |
+
+Texto final e ficheiro produzido não são requisitos para concluir o **plano**. Usar os estados
+existentes no sistema e distinguir plano revisto/aprovado, produção, revisão final e publicação.
+Uma mudança editorial que afete uma aprovação deve respeitar o mecanismo de versão do caso;
+não transportar a aprovação anterior para conteúdo alterado.
+
+### Textos por rede, preenchidos na execução
+
+Prever na mesma ficha legenda, hashtags, primeiro comentário e texto alternativo por
+imagem/cartão, com identificação do destino. Para Facebook e Instagram, permitir uma base
+comum por campo e registar apenas as diferenças por rede, mantendo inequívoco o texto final
+de cada destino. Não duplicar fichas ou exigir preenchimento repetido de texto idêntico.
+Reutilizar os campos existentes; este método não autoriza alterar a ferramenta.
+
+No planeamento, deixar «a preparar na execução» ou «não aplicável», preservando textos já
+existentes e aprovados. A execução preenche os finais segundo as regras da marca e liga as
+aprovações à versão/rede correspondente. A colocação das hashtags e a utilização de comentário
+ou texto alternativo dependem do caso e do formato; não inventar uma regra universal.
+
+**Folga reativa:** prever espaço quando útil, sem quota obrigatória nem entradas vazias só
+para cumprir uma percentagem. A folga não altera por si só a cadência confirmada.
 
 ## Banco de ideias
 
@@ -122,7 +192,7 @@ Duas entradas que não se misturam:
 - **próprias** — perguntas de clientes, objeções ouvidas, o que correu mal, bastidores, dúvidas repetidas;
 - **referências alheias** — formatos e estruturas a estudar, nunca a copiar.
 
-Cada entrada leva pilar, formato sugerido e origem. **Capturar tem de custar menos de 30 segundos, ou ninguém captura.**
+Cada entrada leva pilar, formato sugerido e origem. Manter a captura curta e reutilizar o registo já usado pela equipa.
 
 A fonte mais rica e mais desperdiçada em negócios pequenos são as perguntas recebidas em mensagem, comentário, telefone e balcão.
 
@@ -132,19 +202,21 @@ Campos mínimos: objetivo (o que muda depois de alguém ver isto) · pilar · a 
 
 Modelo em `../assets/briefing-de-peca-modelo.md`.
 
-**Diagnóstico:** se as peças passam sistematicamente por três ou mais rondas de revisão, o problema quase nunca é quem produz — é o briefing ou as normas de marca.
+**Diagnóstico:** se as correções se repetem, rever o que faltou no brief, na referência, na execução ou no critério de revisão. Não atribuir a causa apenas ao número de rondas.
 
 ## Produção em lote
 
 Agrupar tarefas do mesmo tipo em sessões dedicadas, em vez de levar cada peça isoladamente da ideia à publicação. O ganho vem de eliminar troca de contexto e de preparar cenário, material e estado mental uma só vez. ◐
 
-Quatro passagens homogéneas, por esta ordem: **escrever tudo → produzir tudo → editar tudo → agendar tudo.** Nunca fechar uma peça antes de começar a seguinte.
+Na execução autorizada, agrupar escrita, produção e edição quando isso reduzir trabalho.
+Não bloquear peças independentes por uma falta noutra peça. Agendamento é uma operação
+separada, com autorização própria; não é uma consequência automática de planear ou produzir.
 
 Preparar o dia de lote como uma rodagem: guião, lista de planos, adereços, mudanças de roupa (para não parecerem 12 vídeos do mesmo dia), local, ordem de gravação.
 
 Quando o lote abrange várias peças, formatos ou pessoas, passar para o modo **Plano de produção** em `13-plano-de-producao.md`. É aí que se deduplicam os ativos, se contam fotografias e planos, se confirmam formatos e direitos e se prepara o handoff para gestão de projeto.
 
-O lote é o mecanismo que evita as semanas em branco — e é a ausência de semanas em branco, mais do que o volume, que os dados associam a resultado.
+Avaliar o lote pelo tempo poupado, reaproveitamento e qualidade da entrega, sem prometer alcance por manter uma sequência de semanas.
 
 ## Peça-pilar e derivados
 
@@ -152,23 +224,28 @@ Produzir uma peça substancial e derivar dela vários formatos, com os derivados
 
 Derivados típicos de uma sessão: cortes verticais · carrossel com os passos · citação isolada · série de stories · texto para newsletter · resposta a FAQ no site · imagem estática com o dado principal.
 
-**Regra inegociável: derivar não é copiar o ficheiro.** ◐ A orientação de originalidade publicada pelo Instagram em 2026 diz que alterações cosméticas a conteúdo alheio não constituem contribuição criativa e usa uma maioria de conteúdo recente original numa janela móvel de 30 dias. [Instagram for Creators, 30/04/2026](https://creators.instagram.com/blog/rewarding-original-creators-on-instagram) · PLAT-002. A fonte não foi relida nesta revisão, pelo que a aplicação concreta se confirma no Estado da conta. O limiar de “10 ou mais republicações em 30 dias”, anunciado em 2024, ficou histórico e não se combina com o critério de 2026. Cada derivado é reexportado limpo, com capa e primeira linha refeitas para a plataforma de destino.
+Cada derivado deve ter uma função editorial. Reutilizar ficheiro, texto ou seleção quando
+servirem o destino; não impor nova exportação, capa ou primeira linha sem diferença material.
+O método de reutilização e validação por destino pertence ao módulo
+`14-producao-video-curto.md`; políticas voláteis de originalidade consultam-se em PLAT-002
+e PLAT-006. Reutilizar materiais próprios e republicar conteúdo alheio são situações distintas.
 
 ## Aprovação
 
 Tratar como evento com dono e prazo, não como estado de espera indefinido.
 
-Definir por escrito: quem aprova o quê · que peças dispensam aprovação (tipicamente conteúdo recorrente dentro de pilares já validados) · o prazo, findo o qual se considera aprovado · e que o retorno chega todo de uma vez, num sítio só.
-
-**Aprovar o lote, não peça a peça** — aprovar peça a peça anula o ganho de tempo que motivou a delegação.
-
-Em negócio pequeno o aprovador é normalmente o dono, o que torna crítico proteger uma janela fixa na agenda dele. Sem isso, o calendário para.
+Consultar no contexto quem aprova o quê, prazos, canal de feedback e eventuais exceções.
+Revisão por semana, lote ou peça segue o acordo do caso. Não inventar aprovador, prazo ou
+aprovação por silêncio. Uma regra confirmada de avanço por prazo deve ser aplicada apenas
+com as condições e provas exigidas, sem registar aprovação humana que não ocorreu.
+Plano aprovado ou autorizado para produção não equivale a textos/criativos finais aprovados,
+pedido de entrega, publicação ou agendamento.
 
 ## Agendar: o que a ferramenta decide por ti
 
-A produção em lote termina em "agendar tudo" — e é aqui que a operação falha mais vezes.
+Esta secção aplica-se apenas a um pedido de agendamento autorizado, fora da etapa «planear».
 
-**Nativo ou terceiros:** ferramenta nativa da plataforma quando existe (menos pontos de falha, acesso a todos os formatos e às funcionalidades do momento); ferramenta de terceiros quando o ganho é gerir **várias** plataformas num sítio só, com calendário partilhado. **Numa operação de uma pessoa em duas plataformas, o nativo costuma ganhar.**
+**Nativo ou terceiros:** comparar o fluxo já usado, formatos realmente disponíveis, acessibilidade, permissões, custo e revisão. Uma interface nativa pode simplificar a operação; não assumir que oferece todas as funcionalidades. Não trocar de ferramenta sem ganho concreto e autorização.
 
 **Perguntas antes de escolher — a verificar na própria conta, porque muda todos os anos:**
 
@@ -179,25 +256,22 @@ A produção em lote termina em "agendar tudo" — e é aqui que a operação fa
 
 **Depois de agendar, verificar sempre:** que saiu · que saiu com o texto certo · que a ligação funciona.
 
-> **Um agendamento não verificado não é uma publicação.** Falhas silenciosas — sessão expirada, permissão revogada, vídeo rejeitado por formato — são a causa número um das semanas em branco, que são o pior padrão possível.
+> **Um agendamento não verificado não é uma publicação.** Conferir a execução e os destinos; sessão expirada, permissões ou ficheiros recusados podem impedir a publicação.
 
-**Arquivo:** os ficheiros de origem vivem **fora** da ferramenta de agendamento e fora do telemóvel de uma pessoa — pasta com estrutura por mês, com cópia. Uma ferramenta que fecha, uma conta suspensa ou um telemóvel perdido não podem apagar o histórico de produção da marca.
+**Arquivo:** aplicar a convenção existente do projeto para originais, editáveis, exportações e catálogo. Verificar as cópias efetivas; não criar organização paralela por mês/editor nem chamar backup independente a uma cópia no mesmo disco.
 
 **Exportar os dados da conta uma vez por ano** — conteúdo e estatísticas. As plataformas mantêm janelas curtas de histórico de métricas, e a linha de base do `07-analise-e-relatorio.md` perde-se se não for guardada fora.
 
-## Publiquei com erro
+## Publicação com erro
 
-| Erro | Ação |
-|---|---|
-| Gralha que não muda o sentido | Deixar. Corrigir custa mais do que vale |
-| Erro de facto sem consequência | Editar se a plataforma permite; se não, corrigir no primeiro comentário e fixá-lo |
-| **Erro de preço, prazo, condição ou disponibilidade** | **Apagar de imediato e republicar corrigido.** Um preço errado publicado é uma promessa que alguém vai cobrar |
-| Erro que pode ofender ou expor alguém | Apagar, avisar em privado quem foi afetado, e só depois decidir se há nota pública |
-| Peça que não está a correr bem | **Nunca apagar por desempenho.** Apagar não é correção — é apagar o dado que faltava à análise |
+Avaliar o impacto, a capacidade de correção e a autorização existente. Corrigir texto factual
+na publicação quando adequado e suportado; erros de preço, prazo, disponibilidade ou exposição
+de pessoas exigem prioridade e aviso ao responsável. Remoção, republicação ou contacto externo
+só dentro da autorização aplicável. Não impor apagar/republicar automaticamente nem alterar
+uma publicação apenas porque o desempenho inicial é baixo.
 
-Se se apaga e republica, republica-se limpo e não em cima da hora. E regista-se no registo de aprendizagens: **erros de preço e prazo repetem-se sempre pela mesma causa — alguém escreveu de memória em vez de ler o perfil.**
-
-⚠️ "Editar um post depois de publicado destrói o alcance" é folclore corrente, sem fonte oficial de nenhuma plataforma. Não se decide com base nisso.
+Registar correção e causa observada no dono existente. Verificar o resultado publicado e as
+ligações. Uma crença não verificada sobre alcance não deve decidir se um erro material fica visível.
 
 ## Quando o canal principal não é uma rede social
 
@@ -211,7 +285,7 @@ Num negócio elegível que atende clientes presencialmente, o Google Business Pr
 
 - Construir o calendário a partir de listas de datas comemorativas em vez dos pilares — o resultado é uma sucessão de ocasiões sem fio condutor.
 - Comprometer-se com uma cadência que a capacidade real não sustenta: publicar intensamente seis semanas e desaparecer.
-- Confundir consistência com volume — o que conta é o número de **semanas**, não de posts por semana.
+- Confundir cumprimento de cadência com resultado; avaliar qualidade, custo e ação da audiência.
 - Aplicar a uma conta de marca pequena números de frequência retirados de estudos com contas de influenciadores.
 - Não reservar folga reativa.
 - Produzir sem briefing e entrar em rondas infinitas de revisão sobre uma peça que nunca teve objetivo.

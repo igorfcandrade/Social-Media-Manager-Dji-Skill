@@ -36,21 +36,25 @@ silenciar o aviso. Regras de Graph API/Instagram Platform: PLAT-009.
 
 | Pedido | Referência |
 |---|---|
+| Briefing e lacunas de contexto | `references/contexto-do-caso.md` → Briefing adaptativo |
 | Perfil, acessos, incidentes | `references/00-a-conta.md` |
 | Estratégia, público, arranque | `references/01-estrategia-e-publico.md` |
 | Voz e mensagem | `references/02-voz-e-mensagem.md` |
 | Calendário e cadência | `references/03-planeamento-e-calendario.md` |
 | Criação editorial e visual | `references/04-criacao-de-conteudo.md` |
+| Comparar propostas visuais e registar a escolha | `references/04-criacao-de-conteudo.md` → Comparação visual de propostas |
 | Regra de plataforma | `references/05-plataformas.md` e ID aplicável em `references/05-estado-das-plataformas.md` |
 | Comunidade e conversas | `references/06-comunidade-e-dm.md` |
+| Selecionar conversas relevantes para participar | `references/06-comunidade-e-dm.md` → Seleção de conversas relevantes |
 | Métricas e relatório | `references/07-analise-e-relatorio.md` |
 | Promoção paga | `references/08-promocao-paga.md` |
 | Pesquisa de tendências | `references/09-tendencias-e-concorrencia.md`; estado em `references/09-estado-da-vigilancia.md` |
+| Gerir colaborações continuadas com criadores | `references/09-tendencias-e-concorrencia.md` → Gestão continuada de criadores |
 | Direitos, publicidade, crise | `references/10-risco-crise-e-conformidade.md` |
 | Benchmark | `references/11-numeros-de-referencia.md`, amostra e metodologia antes de citar |
 | Modelo de operação altera o método | `references/12-contextos-de-negocio.md` |
 | Lote, campanha ou dependências materiais | `references/13-plano-de-producao.md` |
-| Produzir vídeo até ao ficheiro | `references/14-producao-video-curto.md` |
+| Produzir ou rever vídeo: síntese, montagem, entrega e integração no acervo | `references/14-producao-video-curto.md` |
 
 As fontes primárias estão em `references/FONTES.md`. Afirmações voláteis, incluindo ferramentas
 de produção, pertencem ao registo 05; os consumidores apontam para o ID, sem repetir políticas.
@@ -69,7 +73,7 @@ e inventário quando esse trabalho for necessário; não exige criar um pacote p
 | `formatar-post` | Tema para post pronto, com estrutura declarada | 04 |
 | `gerar-ganchos` | Variações de gancho, testadas contra imediato/específico/verdadeiro | 04 |
 | `comentario-fixado` | Comentário fixado que antecipa a pergunta repetida | 06 |
-| `guiao-video-curto` | Guião para Reels e Shorts, por blocos de tempo | 04 |
+| `guiao-video-curto` | Guião de vídeo curto, por blocos funcionais | 04 |
 | `organizar-fotos-produtos` | Audita fotos/vídeos, compara com o catálogo e prepara cortes/entregas autorizados | 13 |
 | `capa-de-video` | Capa e primeiro fotograma no rácio confirmado do vídeo | 04 |
 | `photo-first-art-direction` | Investiga e define um sistema visual social liderado por fotografia; não cria peças durante a fase de direção | 04 |
@@ -94,9 +98,39 @@ No arranque, reconhecer contexto e estado da conta, propor objetivo e medição,
 segundo público/capacidade, depois pilares e cadência sustentável. Quantidades são decisões do
 caso. No ciclo corrente, partir do calendário e resultados existentes, sem reiniciar a estratégia.
 
+### Planeamento editorial semanal
+
+Aplicar `references/03-planeamento-e-calendario.md` → Planear e rever a semana. A semana ISO,
+o ano ISO e as datas delimitam o trabalho. Usar a ficha e o calendário canónicos do caso;
+a skill da marca localiza as fontes e aplica o método, sem o redefinir. Horários da rotina,
+prazos e regras de aprovação pertencem ao contexto operacional. Num pedido apenas de planeamento,
+terminar no calendário revisto e na passagem para execução. Num pedido de ciclo completo,
+continuar as etapas autorizadas; produção e envio de mensagens exigem âmbito próprio no pedido.
+
+### Retoma e trabalho em lote
+
+Partir do registo existente: objetivo, peças/IDs, versões, decisões e aprovações, materiais,
+estado real, dependências e próximo passo. Atualizar só o que mudou no dono canónico; não
+recontar o histórico nem criar um diário paralelo. Uma fonte inacessível não prova inexistência.
+Agrupar pesquisa, pedidos de material e produção quando partilharem contexto. Trazer a opção
+recomendada e a razão; reservar perguntas para decisões que mudem o trabalho. Separar correção
+de uma peça, decisão reutilizável confirmada e hipótese a testar. No fim do ciclo, encaminhar
+os resultados disponíveis para o módulo 07 e usar a decisão na próxima escolha editorial.
+
 A cadência de revisão é proporcional ao trabalho: acompanhar execução, consolidar resultados e
 propor ajustes com evidência. Recaps e atualizações só se executam no âmbito autorizado. Um
 pedido avulso termina no artefacto pedido; sugerir planeamento quando útil sem o impor.
+
+### Primeira sessão e rotina do acervo
+
+Quando ainda não houver uma sessão utilizável, ou o pedido for organizar/reutilizar materiais,
+seguir o percurso curto em `references/13-plano-de-producao.md` → Primeira sessão e acervo.
+Para uma nova sessão já captada, encaminhar a auditoria incremental para
+`organizar-fotos-produtos`: relatório, seleção proposta, duplicados, qualidade e catálogo.
+Produzir a partir dos ativos aprovados; aproveitar autorizações já dadas. Para planear a
+primeira captação, preparar um ensaio proporcional e rever a amostra antes de aumentar o lote. O estado da sessão e
+as localizações pertencem ao contexto do projeto. Não exigir o plano completo de oito secções,
+uma campanha ou uma integração com o site para começar.
 
 ### Plano de produção
 
@@ -104,6 +138,8 @@ Para lote/campanha, seguir `references/13-plano-de-producao.md` e
 `assets/plano-de-producao-modelo.md`: deduplicar matéria-prima e entregas e usar
 `smm-production-handoff/v1` quando houver passagem para coordenação. Para um único vídeo,
 usar a ficha curta do módulo 14; não exigir as oito secções do plano de lote.
+O briefing adaptativo pertence ao contrato de contexto; a síntese de decisões, montagem,
+revisão por problema observado e editabilidade por componente pertencem ao módulo 14.
 
 `adaptive-project-manager` é uma capacidade independente e opcional. Se não estiver disponível,
 entregar o mesmo handoff portátil. Não copiar a PJM; não alterar quadros, atribuições ou datas
@@ -123,6 +159,8 @@ sem autorização aplicável. Propostas continuam propostas até aceitação.
   por falta de material, identidade, direito, autorização ou informação indispensável.
 - **Prontidão:** identificar objeto e etapa. Um guião escrito é um entregável real, mesmo sem
   captação. Um vídeo pronto para revisão exige ficheiro real e cobertura de inspeção declarada.
+  Produção até à entrega exige também integração verificada na sessão e no catálogo existentes,
+  conforme o módulo 14; projeto no editor ou pré-visualização não substituem o ficheiro entregue.
   Aprovação editorial, inspeção técnica e publicação são estados diferentes.
 - **Execução:** usar capacidades realmente disponíveis. Sem integração, entregar o percurso
   manual e o estado alcançado; nunca descrever uma instrução como operação concluída.

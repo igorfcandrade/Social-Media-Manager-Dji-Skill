@@ -201,6 +201,42 @@ Perguntas mais úteis do que “quem teve mais gostos?”:
 
 **A divulgação é obrigação, não cortesia** — ver `10-risco-crise-e-conformidade.md`.
 
+### Gestão continuada de criadores
+
+◐ Aplicar quando o pedido abranger uma relação ou programa continuado. Uma parceria pontual
+não exige um programa, uma equipa nem uma ferramenta nova. Reutilizar o registo do projeto e
+os critérios de seleção acima; objetivos, orçamento e condições pertencem ao caso.
+
+| Decisão | O que preparar ou confirmar |
+|---|---|
+| Modelo | Publicação no canal do criador, produção de conteúdo para a marca, embaixador continuado ou recomendação com comissão. Distinguir produção de ativos e acesso à audiência; podem ser contratados separadamente. |
+| Adequação | Público, território, estilo, experiência pertinente e disponibilidade comprovada; ligações e datas da evidência. Seguidores não provam vendas, qualidade ou direitos. |
+| Proposta | Entregáveis, frequência sustentável, compensação proposta, custos de produção e critérios de continuidade. Não inventar preços de mercado, retorno esperado ou compromisso do criador. |
+| Acordo | Aplicar os termos escritos acima; distinguir utilização orgânica e paga, canais, território, duração, exclusividade e direitos sobre imagem, autoria e música. Identificar responsável e prova da aceitação. |
+| Produção e revisão | Brief com intenção, factos confirmados, limites e liberdade criativa; ativos, versões, prazos e revisões acordadas. Usar módulo 13 para lotes e módulo 04 para comparação visual, apenas quando pertinentes. |
+| Balanço | Relacionar entregas aceites, custos conhecidos e resultados observados com o objetivo. Propor manter, ajustar, pausar ou terminar, com razão e informação em falta. |
+
+**Acompanhar sem repetir o acordo:** uma entrada por colaboração, com ID do criador e do
+acordo, ligações às fontes, entregas/versionamento, direitos e respetiva validade, estado,
+dependência e próximo passo. Para cada entrega, separar proposta, acordo confirmado, produção,
+revisão, aceitação e publicação comprovada. Compensação e pagamento têm estado próprio;
+conteúdo entregue não prova pagamento, publicação ou autorização de reutilização.
+
+Antes de reutilizar conteúdo, conferir o uso e o período autorizados. Direitos ausentes,
+expirados ou incompatíveis suspendem apenas essa utilização e ficam por resolver. Um presente
+sem compromisso de publicação não se regista como publicação devida. A identificação comercial
+e outras exigências aplicáveis continuam no módulo 10; não importar regras de outra jurisdição.
+
+**Aprender por ciclo:** definir no início o resultado que interessa e os dados que podem ser
+obtidos. No balanço, identificar período, fonte, custos incluídos e limitações de atribuição
+segundo o módulo 07. Dados não fornecidos ficam indisponíveis, não zero; uma preferência visual
+ou um pico de alcance não prova retorno comercial. Manter o histórico relevante e registar a
+decisão humana antes de alterar compromissos.
+
+Preparar uma proposta não autoriza contacto, contratação, pagamentos, acesso a contas,
+publicação ou renovação. Uma função atribuída no plano não cria nem ativa um agente. A
+cadência de acompanhamento é configuração do caso; este método não instala vigilância.
+
 ## Modos de falha
 
 - Confundir previsão com tendência observada.
